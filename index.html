@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рецепти & Оброци</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="header">
+        <h1>Рецепти</h1>
+    </div>
+
+    <div class="container">
+        <div class="meals-grid">
+            <div class="meal-card" data-meal-id="001">
+                <div class="meal-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1612874742237-6526221588e3?w=800&h=600&fit=crop" 
+                         alt="Pasta Carbonara" 
+                         class="meal-image"
+                         data-meal-id="001">
+                    <div class="meal-id-overlay">ID: <span class="id-number">001</span></div>
+                </div>
+                <div class="meal-content">
+                    <h2 class="meal-title">Pasta Carbonara</h2>
+                    <p class="meal-description">Кремаст италијански класик со панчета, јајца и пармезан сирење. Совршена комбинација на вкусови.</p>
+                    <button class="meal-btn" data-meal-id="001">Детали за рецептот</button>
+                </div>
+            </div>
+
+            <div class="meal-card" data-meal-id="002">
+                <div class="meal-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1540189549336-e6e99c3679fe?w=800&h=600&fit=crop" 
+                         alt="Greek Salad" 
+                         class="meal-image"
+                         data-meal-id="002">
+                    <div class="meal-id-overlay">ID: <span class="id-number">002</span></div>
+                </div>
+                <div class="meal-content">
+                    <h2 class="meal-title">Грчка Салата</h2>
+                    <p class="meal-description">Свежа салата со домати, краставици, маслинки, фета сирење и маслиново масло.</p>
+                    <button class="meal-btn" data-meal-id="002">Детали за рецептот</button>
+                </div>
+            </div>
+
+            <div class="meal-card" data-meal-id="003">
+                <div class="meal-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1624353365286-3f8d62daad51?w=800&h=600&fit=crop" 
+                         alt="Chocolate Lava Cake" 
+                         class="meal-image"
+                         data-meal-id="003">
+                    <div class="meal-id-overlay">ID: <span class="id-number">003</span></div>
+                </div>
+                <div class="meal-content">
+                    <h2 class="meal-title">Чоколадна Лава Торта</h2>
+                    <p class="meal-description">Декадентен десерт со течно чоколадно срце. Савршен за љубителите на чоколадо.</p>
+                    <button class="meal-btn" data-meal-id="003">Детали за рецептот</button>
+                </div>
+            </div>
+
+            <div class="meal-card" data-meal-id="004">
+                <div class="meal-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1467003909585-2f8a72700288?w=800&h=600&fit=crop" 
+                         alt="Grilled Salmon" 
+                         class="meal-image"
+                         data-meal-id="004">
+                    <div class="meal-id-overlay">ID: <span class="id-number">004</span></div>
+                </div>
+                <div class="meal-content">
+                    <h2 class="meal-title">Лосос на Скара</h2>
+                    <p class="meal-description">Здрав и вкусен лосос со лимон и билки. Богат со Омега-3 масни киселини.</p>
+                    <button class="meal-btn" data-meal-id="004">Детали за рецептот</button>
+                </div>
+            </div>
+
+            <div class="meal-card" data-meal-id="005">
+                <div class="meal-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1455619452474-d2be8b1e70cd?w=800&h=600&fit=crop" 
+                         alt="Thai Green Curry" 
+                         class="meal-image"
+                         data-meal-id="005">
+                    <div class="meal-id-overlay">ID: <span class="id-number">005</span></div>
+                </div>
+                <div class="meal-content">
+                    <h2 class="meal-title">Тајландско Зелено Кари</h2>
+                    <p class="meal-description">Пикантно и ароматично кари со кокосово млеко, свежо зеленчук и билки.</p>
+                    <button class="meal-btn" data-meal-id="005">Детали за рецептот</button>
+                </div>
+            </div>
+
+            <div class="meal-card" data-meal-id="006">
+                <div class="meal-image-wrapper">
+                    <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=800&h=600&fit=crop" 
+                         alt="Margherita Pizza" 
+                         class="meal-image"
+                         data-meal-id="006">
+                    <div class="meal-id-overlay">ID: <span class="id-number">006</span></div>
+                </div>
+                <div class="meal-content">
+                    <h2 class="meal-title">Пица Маргарита</h2>
+                    <p class="meal-description">Класична италијанска пица со домати, моцарела и свежа босилек.</p>
+                    <button class="meal-btn" data-meal-id="006">Детали за рецептот</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div id="modal-overlay" class="modal-overlay">
+        <div class="modal-content">
+            <button class="modal-close">&times;</button>
+            <div class="modal-body">
+                <div class="modal-image-section">
+                    <img id="modal-image" src="" alt="Meal Image">
+                </div>
+                <div class="modal-info-section">
+                    <h2 id="modal-title" class="modal-title"></h2>
+                    <div class="modal-details">
+                        <div class="detail-section">
+                            <h3>Состојки:</h3>
+                            <ul id="modal-ingredients"></ul>
+                        </div>
+                        <div class="detail-section">
+                            <h3>Нутритивни Информации:</h3>
+                            <div class="nutrition-grid" id="modal-nutrition"></div>
+                        </div>
+                        <div class="detail-section">
+                            <h3>Инструкции:</h3>
+                            <ol id="modal-instructions"></ol>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

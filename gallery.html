@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="mk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Галерија</title>
+    <link rel="stylesheet" href="gallery-styles.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div class="gallery-header">
+        <h1 id="gallery-title">Галерија</h1>
+        <button class="close-btn" onclick="window.close()">Затвори</button>
+    </div>
+
+    <div class="gallery-container">
+        <button class="nav-btn prev-btn" id="prevBtn">&lt;</button>
+        
+        <div class="image-container">
+            <img id="currentImage" src="" alt="Слика">
+        </div>
+        
+        <button class="nav-btn next-btn" id="nextBtn">&gt;</button>
+    </div>
+
+    <div class="image-counter">
+        <span id="currentNum">1</span> / <span id="totalNum">0</span>
+    </div>
+
+    <div class="thumbnails" id="thumbnails"></div>
+
+    <script src="gallery-script.js"></script>
+</body>
+</html>
